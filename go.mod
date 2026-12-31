@@ -1,11 +1,11 @@
 module github.com/tebeka/namegen
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/docker/docker v24.0.7+incompatible
 	github.com/stretchr/testify v1.8.4
-	golang.org/x/text v0.13.0
+	golang.org/x/text v0.39.0
 )
 
 require (
